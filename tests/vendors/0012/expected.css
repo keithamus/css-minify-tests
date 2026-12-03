@@ -1,1 +1,1 @@
-:is(::-moz-range-thumb,::-webkit-slider-thumb){color:red}
+::-moz-range-thumb{color:red}::-webkit-slider-thumb{color:red}
