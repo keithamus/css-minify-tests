@@ -1,0 +1,23 @@
+@media (width < 3px) {
+  .b {
+    color: red;
+  }
+}
+@media (width < 3px) {
+  .c {
+    width: 1px;
+  }
+}
+@media (width < 2px) {
+  .e {
+    width: 2px;
+  }
+}
+.a {
+  margin: 0;
+}
+@media (width < 3px) {
+  .d {
+    margin: 1px;
+  }
+}
