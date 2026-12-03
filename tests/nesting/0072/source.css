@@ -1,0 +1,6 @@
+ul {
+  color: red;
+  & & {
+    color: tan;
+  }
+}

@@ -1,0 +1,6 @@
+.fizz {
+  .x &,
+  .y & {
+    color: red;
+  }
+}

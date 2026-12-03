@@ -1,0 +1,8 @@
+a {
+  @media print {
+    color: red;
+    b {
+      margin: 0;
+    }
+  }
+}
