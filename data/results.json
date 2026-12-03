@@ -1859,6 +1859,16 @@
     "lightningcss": true,
     "sass": false
   },
+  "container/0008": {
+    "clean-css": false,
+    "csskit": true,
+    "csslop": true,
+    "cssnano": false,
+    "csso": false,
+    "esbuild": false,
+    "lightningcss": false,
+    "sass": false
+  },
   "counter-style/0001": {
     "clean-css": false,
     "csskit": true,
@@ -2989,6 +2999,16 @@
     "lightningcss": false,
     "sass": true
   },
+  "layer/0005": {
+    "clean-css": false,
+    "csskit": true,
+    "csslop": true,
+    "cssnano": true,
+    "csso": false,
+    "esbuild": true,
+    "lightningcss": true,
+    "sass": false
+  },
   "media/0001": {
     "clean-css": true,
     "csskit": true,
@@ -3216,6 +3236,16 @@
     "cssnano": true,
     "csso": false,
     "esbuild": false,
+    "lightningcss": false,
+    "sass": false
+  },
+  "media/0024": {
+    "clean-css": false,
+    "csskit": true,
+    "csslop": true,
+    "cssnano": true,
+    "csso": false,
+    "esbuild": true,
     "lightningcss": false,
     "sass": false
   },
@@ -3644,6 +3674,36 @@
     "csskit": false,
     "csslop": true,
     "cssnano": false,
+    "csso": false,
+    "esbuild": false,
+    "lightningcss": false,
+    "sass": false
+  },
+  "merging/0044": {
+    "clean-css": false,
+    "csskit": false,
+    "csslop": true,
+    "cssnano": false,
+    "csso": false,
+    "esbuild": false,
+    "lightningcss": false,
+    "sass": false
+  },
+  "merging/0045": {
+    "clean-css": true,
+    "csskit": false,
+    "csslop": true,
+    "cssnano": false,
+    "csso": false,
+    "esbuild": false,
+    "lightningcss": false,
+    "sass": false
+  },
+  "merging/0046": {
+    "clean-css": false,
+    "csskit": false,
+    "csslop": true,
+    "cssnano": true,
     "csso": false,
     "esbuild": false,
     "lightningcss": false,
@@ -4348,6 +4408,46 @@
     "esbuild": false,
     "lightningcss": false,
     "sass": false
+  },
+  "nesting/0071": {
+    "clean-css": false,
+    "csskit": false,
+    "csslop": true,
+    "cssnano": false,
+    "csso": false,
+    "esbuild": false,
+    "lightningcss": false,
+    "sass": false
+  },
+  "nesting/0072": {
+    "clean-css": false,
+    "csskit": false,
+    "csslop": true,
+    "cssnano": true,
+    "csso": false,
+    "esbuild": true,
+    "lightningcss": true,
+    "sass": false
+  },
+  "nesting/0073": {
+    "clean-css": false,
+    "csskit": false,
+    "csslop": true,
+    "cssnano": true,
+    "csso": false,
+    "esbuild": true,
+    "lightningcss": true,
+    "sass": false
+  },
+  "nesting/0074": {
+    "clean-css": false,
+    "csskit": false,
+    "csslop": true,
+    "cssnano": false,
+    "csso": false,
+    "esbuild": false,
+    "lightningcss": false,
+    "sass": true
   },
   "page/0001": {
     "clean-css": true,
@@ -5383,7 +5483,7 @@
     "clean-css": false,
     "csskit": false,
     "csslop": true,
-    "cssnano": false,
+    "cssnano": true,
     "csso": false,
     "esbuild": false,
     "lightningcss": true,
@@ -5493,7 +5593,7 @@
     "clean-css": false,
     "csskit": false,
     "csslop": true,
-    "cssnano": false,
+    "cssnano": true,
     "csso": false,
     "esbuild": false,
     "lightningcss": true,
@@ -6029,6 +6129,16 @@
     "lightningcss": false,
     "sass": false
   },
+  "shorthands/0069": {
+    "clean-css": true,
+    "csskit": false,
+    "csslop": true,
+    "cssnano": true,
+    "csso": false,
+    "esbuild": false,
+    "lightningcss": true,
+    "sass": false
+  },
   "shorthands-unsafe/0001": {
     "clean-css": true,
     "csskit": true,
@@ -6235,6 +6345,16 @@
     "csslop": true,
     "cssnano": true,
     "csso": true,
+    "esbuild": false,
+    "lightningcss": false,
+    "sass": false
+  },
+  "supports/0008": {
+    "clean-css": false,
+    "csskit": true,
+    "csslop": true,
+    "cssnano": true,
+    "csso": false,
     "esbuild": false,
     "lightningcss": false,
     "sass": false
@@ -7259,6 +7379,16 @@
     "lightningcss": false,
     "sass": false
   },
+  "vendors/0012": {
+    "clean-css": true,
+    "csskit": true,
+    "csslop": true,
+    "cssnano": true,
+    "csso": true,
+    "esbuild": true,
+    "lightningcss": true,
+    "sass": true
+  },
   "whitespace/0001": {
     "clean-css": true,
     "csskit": true,
@@ -7443,7 +7573,7 @@
     "clean-css": false,
     "csskit": true,
     "csslop": true,
-    "cssnano": false,
+    "cssnano": true,
     "csso": true,
     "esbuild": true,
     "lightningcss": true,
