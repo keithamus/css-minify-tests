@@ -1,0 +1,6 @@
+a {
+  display: block;
+  @container (width > 400px) {
+    display: grid;
+  }
+}
