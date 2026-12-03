@@ -23,7 +23,7 @@
     "clean-css": "^5.3.3",
     "cross-env": "^10.1.0",
     "csskit": "^0.0.43",
-    "cssnano": "^9.9.0",
+    "cssnano": "^10.0.1",
     "cssnano-preset-advanced": "^10.0.0",
     "csso": "^5.0.5",
     "esbuild": "^0.28.2",
@@ -53,7 +53,7 @@
   "devEngines": {
     "runtime": {
       "name": "node",
-      "version": "26.13.1"
+      "version": "26.14.0"
     },
     "packageManager": {
       "name": "npm",
