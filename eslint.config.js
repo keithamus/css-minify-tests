@@ -1,4 +1,4 @@
-/* eslint-disable import-x/no-named-as-default-member */
+/* eslint-disable import-x/no-named-as-default-member,import-x/no-unused-modules */
 
 /**
  * @file Configures ESLint rules for the project.
