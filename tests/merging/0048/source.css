@@ -1,0 +1,16 @@
+@media print {
+  .a {
+    color: red;
+  }
+}
+.b {
+  color: tan;
+}
+@media print {
+  .c {
+    color: gold;
+  }
+}
+.b {
+  color: tan;
+}
