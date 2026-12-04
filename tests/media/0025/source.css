@@ -1,0 +1,20 @@
+@media (min-width: 1400px) {
+  .a {
+    position: sticky;
+  }
+}
+@media (min-width: 1200px) {
+  .b {
+    float: left;
+  }
+}
+@media (min-width: 1400px) {
+  .c {
+    float: left;
+  }
+}
+@media (min-width: 1200px) {
+  .d {
+    font-size: 1rem;
+  }
+}
