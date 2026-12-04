@@ -1,0 +1,14 @@
+.a {
+  color: red;
+}
+.a:focus {
+  z-index: 3;
+}
+@media print {
+  .a {
+    color: tan;
+  }
+}
+.a:hover {
+  color: gold;
+}
