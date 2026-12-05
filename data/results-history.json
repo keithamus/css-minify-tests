@@ -1,5 +1,51 @@
 [
   {
+    "date": "2026-12-05T01:53:19.833Z",
+    "testCount": 778,
+    "minifiers": {
+      "clean-css": {
+        "version": "5.3.3",
+        "pass": 220,
+        "total": 778
+      },
+      "csskit": {
+        "version": "0.0.43",
+        "pass": 348,
+        "total": 778
+      },
+      "csslop": {
+        "version": "0.0.76",
+        "pass": 778,
+        "total": 778
+      },
+      "cssnano": {
+        "version": "10.0.1",
+        "pass": 362,
+        "total": 778
+      },
+      "csso": {
+        "version": "5.0.5",
+        "pass": 225,
+        "total": 778
+      },
+      "esbuild": {
+        "version": "0.28.2",
+        "pass": 265,
+        "total": 778
+      },
+      "lightningcss": {
+        "version": "1.33.0",
+        "pass": 382,
+        "total": 778
+      },
+      "sass": {
+        "version": "1.108.2",
+        "pass": 185,
+        "total": 778
+      }
+    }
+  },
+  {
     "date": "2026-12-03T15:24:08.043Z",
     "testCount": 773,
     "minifiers": {

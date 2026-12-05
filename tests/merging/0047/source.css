@@ -1,0 +1,12 @@
+.a {
+  display: block;
+}
+.b {
+  display: block;
+  color: red;
+}
+.b,
+.c {
+  display: block;
+  padding: 0;
+}

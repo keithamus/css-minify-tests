@@ -1,0 +1,11 @@
+.b {
+  color: tan;
+}
+@media print {
+  .b {
+    color: gold;
+  }
+}
+.b {
+  color: tan;
+}

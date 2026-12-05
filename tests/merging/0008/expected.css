@@ -1,1 +1,1 @@
-@media(width>=1px){a{color:red}}a{background:red;color:gold;@media(width>=1px){background:tan}}
+@media(width>=1px){a{color:tan;width:1px}}a{background:red;color:gold;@media(width>=1px){background:tan}}

@@ -1,6 +1,7 @@
 @media (width >= 1px) {
   a {
-    color: red;
+    color: tan;
+    width: 1px;
   }
 }
 a {
