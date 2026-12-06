@@ -1,0 +1,1 @@
+.foo{margin:0;&:where(.x){margin:5px}}.foo{margin-top:1px}
