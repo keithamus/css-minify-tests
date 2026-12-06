@@ -1,5 +1,11 @@
-# Nest adjacent selectors with the same parent first before merging
+# Apply `margin` shorthands during merge/nest (with short selectors)
 
-In this test, there are many adjacent selectors that can be nested, and there is
-a `margin:0` shared that could be merged, but would result in a larger output.
-The `nav:is(.a,.b,.c,.d){` if nested as `nav{&.a,&.b,&.c,&.d{` is also longer.
+Of the 3 rules, the first and third both target the same selector. The rule
+separating them does not cause a conflict, so the 3rd rule can be merged into
+the first. This puts a `margin` and `margin-left` property in the same rule,
+which should be combined into a `margin` shorthand. Finally the second rule can
+be nested in the first rule.
+
+This is identical to `nesting/0076` "Apply `margin` shorthands during
+merge/nest", however with a shorter selector, since merge and nesting is
+impacted by selector length.

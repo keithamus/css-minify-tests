@@ -1,0 +1,1 @@
+q{margin:0}nav{&:is(.a,.b,.c,.d){--x:1;margin:0;>a,>b{color:gold}}>p{color:red;>i{color:tan}}}

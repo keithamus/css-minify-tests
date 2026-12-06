@@ -1,17 +1,10 @@
-q {
+a {
+  display: flex;
   margin: 0;
 }
-nav:is(.a, .b, .c, .d) {
-  --x: 1;
-  margin: 0
+a > * {
+  margin: 0;
 }
-nav > p {
-  color: red;
-}
-nav > p > i {
-  color: tan;
-}
-nav:is(.a, .b, .c, .d) > a,
-nav:is(.a, .b, .c, .d) > b {
-  color: gold;
+a {
+  margin-left: -30px;
 }
