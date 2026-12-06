@@ -1,0 +1,10 @@
+.fizzbuzz {
+  display: flex;
+  margin: 0;
+}
+.fizzbuzz > * {
+  margin: 0;
+}
+.fizzbuzz {
+  margin-left: -30px;
+}
