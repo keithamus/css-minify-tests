@@ -1,47 +1,47 @@
 [
   {
-    "date": "2026-12-13T15:22:31.071Z",
-    "testCount": 784,
+    "date": "2026-12-13T20:03:14.330Z",
+    "testCount": 790,
     "minifiers": {
       "clean-css": {
         "version": "5.3.3",
-        "pass": 220,
-        "total": 784
+        "pass": 221,
+        "total": 790
       },
       "csskit": {
         "version": "0.0.43",
         "pass": 348,
-        "total": 784
+        "total": 790
       },
       "csslop": {
-        "version": "0.0.77",
-        "pass": 784,
-        "total": 784
+        "version": "0.0.78",
+        "pass": 790,
+        "total": 790
       },
       "cssnano": {
         "version": "10.1.1",
-        "pass": 362,
-        "total": 784
+        "pass": 367,
+        "total": 790
       },
       "csso": {
         "version": "5.0.5",
         "pass": 225,
-        "total": 784
+        "total": 790
       },
       "esbuild": {
         "version": "0.28.2",
-        "pass": 265,
-        "total": 784
+        "pass": 266,
+        "total": 790
       },
       "lightningcss": {
         "version": "1.33.0",
-        "pass": 382,
-        "total": 784
+        "pass": 384,
+        "total": 790
       },
       "sass": {
         "version": "1.109.0",
         "pass": 185,
-        "total": 784
+        "total": 790
       }
     }
   },
