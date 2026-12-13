@@ -1,4 +1,4 @@
-# Remove extra colon from `::first-child`
+# Remove extra colon from `::first-letter`
 
-Convert `::first-child` in selectors to `:first-child` to save a character.
-Browsers that support `::first-child` also support `:first-child`.
+Convert `::first-letter` in selectors to `:first-letter` to save a character.
+Browsers that support `::first-letter` also support `:first-letter`.
