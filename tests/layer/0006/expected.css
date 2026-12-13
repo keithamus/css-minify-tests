@@ -1,0 +1,1 @@
+@layer reset{*{box-sizing:border-box}}@layer base{h1{font-size:2rem}}@layer app{.widget{width:1px}}

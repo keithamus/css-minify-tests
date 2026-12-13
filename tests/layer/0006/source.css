@@ -1,0 +1,13 @@
+@layer reset, base, app;
+
+@layer app {
+  .widget { width: 1px; }
+}
+
+@layer base {
+  h1 { font-size: 2rem; }
+}
+
+@layer reset {
+  * { box-sizing: border-box; }
+}
