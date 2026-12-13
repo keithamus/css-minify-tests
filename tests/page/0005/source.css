@@ -1,0 +1,7 @@
+@page:first {
+  margin: 1in;
+  @top-left {
+    content: "a";
+  }
+  color: red;
+}
