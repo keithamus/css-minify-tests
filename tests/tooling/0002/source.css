@@ -1,0 +1,9 @@
+.component {
+  padding: 1rem;
+  :global(.nested) {
+    padding: 2rem;
+    .nested-nested {
+      padding: 3rem;
+    }
+  }
+}
