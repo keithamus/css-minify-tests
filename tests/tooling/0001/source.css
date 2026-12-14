@@ -1,0 +1,8 @@
+@theme {
+  --a: 1;
+  @keyframes x {
+    from {
+      opacity: 0;
+    }
+  }
+}
