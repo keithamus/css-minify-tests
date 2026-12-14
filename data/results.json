@@ -2889,16 +2889,6 @@
     "lightningcss": true,
     "sass": false
   },
-  "keyframes/0003": {
-    "clean-css": false,
-    "csskit": false,
-    "csslop": true,
-    "cssnano": true,
-    "csso": false,
-    "esbuild": false,
-    "lightningcss": false,
-    "sass": false
-  },
   "lang/0001": {
     "clean-css": false,
     "csskit": false,
@@ -6594,6 +6584,16 @@
     "csskit": false,
     "csslop": true,
     "cssnano": false,
+    "csso": false,
+    "esbuild": false,
+    "lightningcss": false,
+    "sass": false
+  },
+  "tooling/0001": {
+    "clean-css": false,
+    "csskit": false,
+    "csslop": true,
+    "cssnano": true,
     "csso": false,
     "esbuild": false,
     "lightningcss": false,
