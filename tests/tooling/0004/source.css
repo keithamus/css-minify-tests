@@ -1,0 +1,15 @@
+.text {
+  color: v-bind(myColor);
+}
+p {
+  color: v-bind(theme["my color"]);
+}
+:slotted(div) {
+  color: red;
+}
+.a :deep(.b) {
+  color: tan;
+}
+:global(.gold) {
+  color: gold;
+}
