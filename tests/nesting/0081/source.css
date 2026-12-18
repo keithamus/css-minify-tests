@@ -1,0 +1,5 @@
+input:checked .a { left: 2px; }
+input:focus .a { color: red; }
+input:checked:focus .a { color: tan; }
+.b { display: none; }
+input:checked .b { display: block; }
