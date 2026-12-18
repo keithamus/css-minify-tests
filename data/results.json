@@ -1467,7 +1467,7 @@
     "csso": false,
     "esbuild": false,
     "lightningcss": true,
-    "sass": true
+    "sass": false
   },
   "colors/0063": {
     "clean-css": true,

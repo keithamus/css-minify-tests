@@ -11,7 +11,7 @@
       "csso": 7184694,
       "esbuild": 7716095,
       "lightningcss": 6600313,
-      "sass": 7306477
+      "sass": 7306502
     }
   },
   {
@@ -131,7 +131,7 @@
       "csso": 24705,
       "esbuild": 25575,
       "lightningcss": 25338,
-      "sass": 26877
+      "sass": 26895
     }
   },
   {
@@ -341,7 +341,7 @@
       "csso": 160404,
       "esbuild": 161001,
       "lightningcss": 143919,
-      "sass": 163510
+      "sass": 163506
     }
   },
   {
@@ -791,7 +791,7 @@
       "csso": 71430,
       "esbuild": 71438,
       "lightningcss": 69741,
-      "sass": 72249
+      "sass": 72253
     }
   },
   {
@@ -971,7 +971,7 @@
       "csso": 75516,
       "esbuild": 78224,
       "lightningcss": 68459,
-      "sass": 87046
+      "sass": 87048
     }
   },
   {
@@ -1301,7 +1301,7 @@
       "csso": "ERROR",
       "esbuild": 23354,
       "lightningcss": 22976,
-      "sass": 25708
+      "sass": 25710
     }
   },
   {
@@ -1406,7 +1406,7 @@
       "csso": 23990,
       "esbuild": 24223,
       "lightningcss": 22567,
-      "sass": 24287
+      "sass": 24291
     }
   },
   {
@@ -2396,7 +2396,7 @@
       "csso": 45780,
       "esbuild": 46266,
       "lightningcss": 44257,
-      "sass": 46896
+      "sass": 46895
     }
   },
   {
