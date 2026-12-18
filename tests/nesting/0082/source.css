@@ -1,0 +1,16 @@
+@media print {
+  .a:disabled,
+  .a.x {
+    border: none;
+  }
+  .a:active .c {
+    color: red;
+  }
+  .a:active .d {
+    color: tan;
+  }
+  .a:invalid,
+  .a.y {
+    border: none;
+  }
+}
