@@ -1,15 +1,5 @@
-.a {
-  quotes: "" "";
-}
-.b {
-  color: red;
-}
-.c {
-  quotes: '' '' '' '';
-}
-.d {
-  color: tan;
-}
-.e {
-  quotes: none;
-}
+.a { quotes: "" "" "" "" "" ""; }
+.b { quotes: '' '' '' ''; }
+.c { quotes: "" ""; }
+.d { quotes:""""; }
+.e { quotes:none; }

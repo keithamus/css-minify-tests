@@ -1,0 +1,18 @@
+.foo {
+  color: red;
+  &:hover {
+    color: tan;
+  }
+  &:focus {
+    color: gold;
+  }
+}
+.foo {
+  color: red;
+}
+.foo:hover {
+  color: tan;
+}
+.foo:focus{
+  color: gold;
+}
