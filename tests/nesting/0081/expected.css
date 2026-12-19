@@ -1,0 +1,1 @@
+input{&:checked{.a{left:2px}.b{display:block}&:focus .a{color:tan}}&:focus .a{color:red}}.b{display:none}
