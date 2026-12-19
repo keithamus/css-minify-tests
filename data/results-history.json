@@ -1,6 +1,6 @@
 [
   {
-    "date": "2026-12-18T23:11:54.695Z",
+    "date": "2026-12-19T04:14:48.171Z",
     "testCount": 801,
     "minifiers": {
       "clean-css": {
@@ -39,8 +39,8 @@
         "total": 801
       },
       "sass": {
-        "version": "2.1.0",
-        "pass": 184,
+        "version": "2.2.0",
+        "pass": 186,
         "total": 801
       }
     }
