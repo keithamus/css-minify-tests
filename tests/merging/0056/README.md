@@ -7,4 +7,4 @@ rules can be nested and the bottom two media queries with the same condition
 can be merged. The first media query and last ones both involve setting the
 `color` property on a class (`.a` and `.c`), which is a potential conflict with
 `.b` which also sets `color` at the same level of specificity. Because of this,
-the first media query cannot be reposition to safely merge with the others.
+the first media query cannot be repositioned safely to merge with the others.
