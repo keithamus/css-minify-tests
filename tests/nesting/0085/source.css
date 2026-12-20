@@ -1,0 +1,12 @@
+.foo {
+  color: red;
+}
+.bar {
+  border-style: solid;
+  border-color: red;
+  border-width: 2px;
+  color: tan;
+}
+.foo:before {
+  color: gold;
+}
