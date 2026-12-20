@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html>
+  <head>
+    <meta charset="utf-8">
+    <link rel="stylesheet" href="../../../validate.css">
+    <title>Validate: Remove rule following extra ending curly brace</title>
+  </head>
+  <body>
+    <div>
+      <div>
+        <h2>Source (unminified)</h2>
+        <style>
+          .source .a {
+            color: red;
+          }}
+          .source .b {
+            color: tan;
+          }
+          .source .c {
+            color: gold;
+          }
+        </style>
+        <div class="container">
+          <div class="source">
+            <span class="a">Red</span>
+            <span class="b">Tan</span>
+            <span class="c">Gold</span>
+          </div>
+        </div>
+      </div>
+      <div class="expected-container">
+        <h2>Expected (minified)</h2>
+        <style>
+          .expected{.a{color:red}.c{color:gold}}
+        </style>
+        <div class="container">
+          <div class="expected">
+            <span class="a">Red</span>
+            <span class="b">Tan</span>
+            <span class="c">Gold</span>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <p>
+      Because of an erroneous extra closing bracket after the first rule, the second is ignored by the browser. Thus removing the second rule produces the same outcome in the browser for fewer bytes.
+    </p>
+  </body>
+</html>
