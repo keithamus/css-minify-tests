@@ -1,0 +1,21 @@
+@media (hover: hover) {
+  .a {
+    color: gold;
+  }
+}
+.b {
+  color: red;
+}
+@media (hover: hover) {
+  .c {
+    color: tan;
+  }
+}
+.b .d {
+  fill: red;
+}
+@media (hover: hover) {
+  .e {
+    background: tan;
+  }
+}
