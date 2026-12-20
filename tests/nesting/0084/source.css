@@ -1,0 +1,6 @@
+.z :is(.b, .c) li li .x {
+  color: red;
+}
+.z :is(.b, .c) li li li .x {
+  color: tan;
+}
