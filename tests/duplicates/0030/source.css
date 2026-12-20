@@ -1,0 +1,4 @@
+.a .b::before,
+.a .b:before {
+  color: red;
+}
