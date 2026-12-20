@@ -1,0 +1,5 @@
+.a { transition: color 1s ease, font-size 1s ease; }
+.b { transition: color 0s linear; }
+.c { transition: color 1s linear 0s allow-discrete; }
+.d { transition: color 1s linear 1s normal; }
+.e { transition: all 1s linear; }
