@@ -1,6 +1,9 @@
-a {
+.a {
   background: transparent;
 }
-b {
+.b {
   background: #0000;
+}
+.c {
+  background: rgba(0, 0, 0, 0);
 }
