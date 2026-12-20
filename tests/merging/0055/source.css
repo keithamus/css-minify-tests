@@ -1,0 +1,7 @@
+.a {
+  transition-duration: .3s;
+  color: red;
+}
+.b {
+  transition-duration: 300ms;
+}
