@@ -1,0 +1,8 @@
+a {
+  text-decoration-color: red;
+  text-decoration-inset: 20px;
+  text-decoration-line: underline;
+  text-decoration-skip-ink: none;
+  text-decoration-style: dotted;
+  text-decoration-thickness: 3px;
+}
