@@ -1,0 +1,1 @@
+.agreed:checked{color:red;.agreements:has(&){border-color:tan}}.a,.b{padding:1px;div:where(&){width:1px}}

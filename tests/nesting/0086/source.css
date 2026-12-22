@@ -1,0 +1,13 @@
+.agreed:checked {
+  color: red;
+  .agreements:has(.agreed:checked) {
+    border-color: tan;
+  }
+}
+
+.a, .b {
+  padding: 1px;
+  div:where(.a,.b) {
+    width: 1px;
+  }
+}
