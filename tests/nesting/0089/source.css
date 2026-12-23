@@ -1,0 +1,9 @@
+.a { color: red; }
+@media print {
+  .b { top: 0; }
+}
+.b { left: 0; }
+@media print {
+  .b { left: 1px; }
+}
+.c { color: red; }
