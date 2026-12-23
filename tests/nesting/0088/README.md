@@ -7,5 +7,5 @@ it safe to move it up to be adjacent to them to be merged (because it uses the
 same condition). All rules, including those in the media query, start with
 `.nav button`, and can therefore be nested under it. Once the `@media` block is
 nested, all of its children can have the `.nav button` prefix removed. This
-leaves behind the top level `&hover{color:gold}` which must be positioned after
+leaves behind the top level `&:hover{color:gold}` which must be positioned after
 the `@media` block when nested, so the cascade is preserved.
