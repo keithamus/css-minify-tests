@@ -1,0 +1,3 @@
+.a {
+  color: hsl(random(property-scoped, 0, 360), 75%, 25%);
+}
