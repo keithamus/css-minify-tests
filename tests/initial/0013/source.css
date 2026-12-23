@@ -1,0 +1,8 @@
+.a { timeline-trigger-name: initial; }
+.b { timeline-trigger-source: initial }
+.c { timeline-trigger-activation-range: initial; }
+.d { timeline-trigger-activation-range-start: initial }
+.e { timeline-trigger-activation-range-end: initial }
+.f { timeline-trigger-active-range: initial; }
+.g { timeline-trigger-active-range-start: initial; }
+.h { timeline-trigger-active-range-end: initial; }
