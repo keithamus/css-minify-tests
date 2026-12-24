@@ -1,13 +1,9 @@
-.agreed:checked {
-  color: red;
-  .agreements:has(.agreed:checked) {
-    border-color: tan;
-  }
+.a { color: red; }
+@media print {
+  .b { top: 0; }
 }
-
-.a, .b {
-  padding: 1px;
-  div:where(.a,.b) {
-    width: 1px;
-  }
+.b { left: 0; }
+@media print {
+  .b { left: 1px; }
 }
+.c { color: red; }
