@@ -4,7 +4,7 @@
 
 .b {
   mask-image: url(mask.svg);
-  mask-position: center;
+  mask-position: 50%;
   mask-size: cover;
   mask-repeat: no-repeat;
   mask-origin: border-box;
