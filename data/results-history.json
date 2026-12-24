@@ -1,6 +1,6 @@
 [
   {
-    "date": "2026-12-24T07:05:09.008Z",
+    "date": "2026-12-24T21:39:13.455Z",
     "testCount": 836,
     "minifiers": {
       "clean-css": {
@@ -14,7 +14,7 @@
         "total": 836
       },
       "csslop": {
-        "version": "0.0.82",
+        "version": "0.0.83",
         "pass": 836,
         "total": 836
       },
