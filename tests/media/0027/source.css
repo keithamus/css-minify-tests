@@ -1,0 +1,7 @@
+@media print { .a { top: 1px; } }
+@media screen{ .b { top: 2px; } }
+@media print { .c { top: 2px; } }
+@media screen{ .d { top: 3px; } }
+@media print { .e { top: 3px; } }
+@media screen{ .f { top: 4px; } }
+@media print { .g { top: 4px; } }

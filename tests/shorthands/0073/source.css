@@ -1,0 +1,20 @@
+.a {
+  border-width: medium;
+  border-style: none;
+  border-color: currentcolor;
+}
+.b {
+  border-width: 1px;
+  border-style: none;
+  border-color: currentcolor;
+}
+.c {
+  border-width: medium;
+  border-style: solid;
+  border-color: currentcolor;
+}
+.d {
+  border-width: medium;
+  border-style: none;
+  border-color: red;
+}

@@ -1,0 +1,18 @@
+p:before {
+  content: initial;
+}
+p:after{
+  content: initial;
+}
+div {
+  content: initial;
+}
+li::marker{
+  content: initial;
+}
+input::placeholder{
+  content: initial;
+}
+input::file-selector-button{
+  content: initial;
+}

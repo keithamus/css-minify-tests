@@ -1,0 +1,5 @@
+h1 {
+  padding:
+    random(property-index-scoped, 0.5rem, 2rem)
+    random(property-index-scoped, 0.25rem, 3rem);
+}

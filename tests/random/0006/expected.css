@@ -1,0 +1,1 @@
+.card{rotate:random(--random-rotation element-scoped,-5deg,5deg,1deg)}
