@@ -5,7 +5,7 @@
     "size": 10323906,
     "results": {
       "clean-css": 7412473,
-      "csskit": 7740128,
+      "csskit": 7740366,
       "csslop": 5937914,
       "cssnano": 6413060,
       "csso": 7184694,
@@ -845,7 +845,7 @@
     "size": 58457,
     "results": {
       "clean-css": 27567,
-      "csskit": 39700,
+      "csskit": 39811,
       "csslop": 36995,
       "cssnano": 38161,
       "csso": 18840,
@@ -905,7 +905,7 @@
     "size": 48515,
     "results": {
       "clean-css": 28490,
-      "csskit": 37988,
+      "csskit": 38002,
       "csslop": 35598,
       "cssnano": 36220,
       "csso": 19479,
@@ -950,7 +950,7 @@
     "size": 30985,
     "results": {
       "clean-css": 22271,
-      "csskit": 22478,
+      "csskit": 22479,
       "csslop": 16885,
       "cssnano": "ERROR",
       "csso": 20247,
@@ -1295,7 +1295,7 @@
     "size": 31390,
     "results": {
       "clean-css": "ERROR",
-      "csskit": 22996,
+      "csskit": 23013,
       "csslop": 22687,
       "cssnano": 23008,
       "csso": "ERROR",
@@ -1535,7 +1535,7 @@
     "size": 76016,
     "results": {
       "clean-css": "ERROR",
-      "csskit": 60535,
+      "csskit": 60606,
       "csslop": 59800,
       "cssnano": 60638,
       "csso": 44650,
@@ -1625,7 +1625,7 @@
     "size": 17759,
     "results": {
       "clean-css": 7870,
-      "csskit": 12224,
+      "csskit": 12225,
       "csslop": 11473,
       "cssnano": 11867,
       "csso": 10017,
@@ -2420,7 +2420,7 @@
     "size": 25863,
     "results": {
       "clean-css": 20776,
-      "csskit": 20957,
+      "csskit": 20980,
       "csslop": 18518,
       "cssnano": 19533,
       "csso": 20457,
