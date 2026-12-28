@@ -1,0 +1,18 @@
+@media print {
+  .x {
+    color: red;
+  }
+}
+.y {
+  color: tan;
+}
+@media print {
+  .a, .b {
+    top: 1px;
+  }
+}
+@media print {
+  .b {
+    top: 2px;
+  }
+}

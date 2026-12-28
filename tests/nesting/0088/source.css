@@ -1,0 +1,18 @@
+@media print {
+  .nav button:disabled {
+    color: red;
+  }
+}
+@media print {
+  .nav button {
+    color: tan;
+  }
+}
+.nav button:hover {
+  color: gold;
+}
+@media print {
+  .nav button[aria-expanded]:before {
+    content: none;
+  }
+}

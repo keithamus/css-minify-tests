@@ -1,0 +1,6 @@
+.a {
+  scale: random(0, 1);
+}
+.b {
+  scale: random(auto, 0, 1);
+}

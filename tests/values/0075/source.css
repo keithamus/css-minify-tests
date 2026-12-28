@@ -1,0 +1,9 @@
+.a {
+  mask-position: 10% center;
+}
+.b {
+  mask-position: 10% 50.0%;
+}
+.c {
+  mask-position: 10% calc(50% * 1);
+}
