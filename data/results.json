@@ -8243,7 +8243,7 @@
     "clean-css": true,
     "csskit": true,
     "csslop": true,
-    "cssnano": false,
+    "cssnano": true,
     "csso": true,
     "esbuild": true,
     "lightningcss": true,
