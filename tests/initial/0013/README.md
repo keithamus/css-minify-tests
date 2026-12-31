@@ -1,6 +1,6 @@
-# `timeline-trigger-*` initial values
+# `animation-trigger:initial` to `none`
 
-Replace the `initial` value on `timeline-trigger-*` properties with their
-default value when shorter.
+The `initial` value for the `animation-trigger` property is `none` which is
+shorter.
 
-* https://developer.mozilla.org/en-US/docs/Web/CSS/Reference/Properties/timeline-trigger#formal_definition
+* https://developer.mozilla.org/en-US/docs/Web/CSS/Reference/Properties/animation-trigger#formal_definition
