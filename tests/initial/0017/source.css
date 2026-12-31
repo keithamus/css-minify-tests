@@ -1,0 +1,6 @@
+.a:before {
+  content: initial;
+}
+.b:after {
+  content: normal;
+}

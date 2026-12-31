@@ -1,0 +1,9 @@
+.foo:before {
+  content: none;
+}
+a {
+  color: red;
+}
+input[type=file] {
+  content: normal;
+}

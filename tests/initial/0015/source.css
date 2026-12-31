@@ -1,0 +1,6 @@
+p:before {
+  content: none;
+}
+div {
+  content: normal;
+}

@@ -1,18 +1,8 @@
-p:before {
-  content: initial;
-}
-p:after{
-  content: initial;
-}
-div {
-  content: initial;
-}
-li::marker{
-  content: initial;
-}
-input::placeholder{
-  content: initial;
-}
-input::file-selector-button{
-  content: initial;
-}
+.a { timeline-trigger-name: initial; }
+.b { timeline-trigger-source: initial }
+.c { timeline-trigger-activation-range: initial; }
+.d { timeline-trigger-activation-range-start: initial }
+.e { timeline-trigger-activation-range-end: initial }
+.f { timeline-trigger-active-range: initial; }
+.g { timeline-trigger-active-range-start: initial; }
+.h { timeline-trigger-active-range-end: initial; }
