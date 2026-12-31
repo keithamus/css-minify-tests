@@ -1,0 +1,9 @@
+a, .a {
+  color: red;
+}
+:is(a, .a).b {
+  color: tan;
+}
+:is(a, .a).c {
+  color: gold;
+}
