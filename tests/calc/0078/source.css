@@ -1,0 +1,3 @@
+a {
+  width: min(1vw, max(1vw, 1vh));
+}
