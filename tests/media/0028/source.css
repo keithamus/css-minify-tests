@@ -1,0 +1,5 @@
+@media (width >= calc(20em + 20rem)) {
+  a {
+    color: red;
+  }
+}
