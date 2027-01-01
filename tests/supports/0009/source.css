@@ -1,0 +1,9 @@
+a {
+  color: red;
+}
+@supports (display: grid) {
+  a {
+    color: tan;
+    margin: 0;
+  }
+}
