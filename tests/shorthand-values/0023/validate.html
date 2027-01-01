@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <link rel="stylesheet" href="../../../validate.css">
+    <title>Validate: keep the zero-length flex basis</title>
+    <style>
+      .sample {
+        display: flex;
+        flex-direction: column;
+        border: 1px solid;
+      }
+      .sample a {
+        min-height: 0;
+        overflow: hidden;
+      }
+      .sample span {
+        display: block;
+        height: 20px;
+        background: currentColor;
+      }
+      .source a {
+        flex: 0 0 0px;
+      }
+      .expected a{flex:0 0 0}
+      .omitted a{flex:0 0}
+    </style>
+  </head>
+  <body>
+    <div class="compare">
+      <div>
+        <h2>Source: <code>0 0 0px</code></h2>
+        <div class="sample source"><a><span></span></a></div>
+      </div>
+      <div>
+        <h2>Expected: <code>0 0 0</code></h2>
+        <div class="sample expected"><a><span></span></a></div>
+      </div>
+      <div>
+        <h2>Unsafe: <code>0 0</code></h2>
+        <div class="sample omitted"><a><span></span></a></div>
+      </div>
+    </div>
+    <p>The first two items collapse to 0px. The third stays 20px tall because
+      the omitted <code>0%</code> basis resolves to content size in an
+      auto-height column.</p>
+  </body>
+</html>
