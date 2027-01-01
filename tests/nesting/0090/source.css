@@ -1,0 +1,15 @@
+.card {
+  color: red;
+}
+.other.thing {
+  color: tan;
+}
+.card.is-x:hover:focus {
+  color: gold;
+}
+.card.is-y {
+  color: tan;
+}
+.card.is-z:hover:focus {
+  color: gold;
+}
