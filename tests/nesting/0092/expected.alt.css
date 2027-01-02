@@ -1,0 +1,1 @@
+.toggle-input{&.is-x,&.is-y{.label{color:red;&:before{color:gold}@media print{color:tan}}}}

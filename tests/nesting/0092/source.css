@@ -1,0 +1,14 @@
+.toggle-input.is-x .label,
+.toggle-input.is-y .label {
+  color: red;
+}
+@media print {
+  .toggle-input.is-x .label,
+  .toggle-input.is-y .label {
+    color: tan;
+  }
+}
+.toggle-input.is-x .label:before,
+.toggle-input.is-y .label:before {
+  color: gold;
+}

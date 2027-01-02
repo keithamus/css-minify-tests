@@ -1,0 +1,5 @@
+@media (max-width: calc(100% - 300px)) {
+  a {
+    color: red;
+  }
+}

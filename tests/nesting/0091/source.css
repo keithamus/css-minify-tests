@@ -1,0 +1,4 @@
+:is(section.alpha, section.beta) .view .box > a > b,
+:is(section.alpha, section.beta) .view .box > a > i {
+  width: 0;
+}

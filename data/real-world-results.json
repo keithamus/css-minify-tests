@@ -6,7 +6,7 @@
     "results": {
       "clean-css": 7412473,
       "csskit": 7740366,
-      "csslop": 5937101,
+      "csslop": 5938632,
       "cssnano": 6413171,
       "csso": 7184694,
       "esbuild": 7716095,
@@ -66,7 +66,7 @@
     "results": {
       "clean-css": 19136,
       "csskit": 19379,
-      "csslop": 17218,
+      "csslop": 17221,
       "cssnano": 18959,
       "csso": 19073,
       "esbuild": 19250,
@@ -96,7 +96,7 @@
     "results": {
       "clean-css": 315879,
       "csskit": 337576,
-      "csslop": 280464,
+      "csslop": 280478,
       "cssnano": 300827,
       "csso": 315667,
       "esbuild": 320007,
@@ -246,7 +246,7 @@
     "results": {
       "clean-css": 88176,
       "csskit": 88193,
-      "csslop": 80431,
+      "csslop": 80491,
       "cssnano": 87396,
       "csso": 87717,
       "esbuild": 88571,
@@ -261,7 +261,7 @@
     "results": {
       "clean-css": 7084,
       "csskit": 7198,
-      "csslop": 5711,
+      "csslop": 5692,
       "cssnano": 7084,
       "csso": 7063,
       "esbuild": 7207,
@@ -321,7 +321,7 @@
     "results": {
       "clean-css": 102771,
       "csskit": 117900,
-      "csslop": 67584,
+      "csslop": 67635,
       "cssnano": 84675,
       "csso": 110077,
       "esbuild": 117202,
@@ -351,7 +351,7 @@
     "results": {
       "clean-css": 230252,
       "csskit": 230489,
-      "csslop": 208464,
+      "csslop": 208478,
       "cssnano": 217906,
       "csso": 228303,
       "esbuild": 232385,
@@ -366,7 +366,7 @@
     "results": {
       "clean-css": 31411,
       "csskit": 34526,
-      "csslop": 21531,
+      "csslop": 21755,
       "cssnano": 24723,
       "csso": 30935,
       "esbuild": 34802,
@@ -396,7 +396,7 @@
     "results": {
       "clean-css": 59901,
       "csskit": 76936,
-      "csslop": 45604,
+      "csslop": 45607,
       "cssnano": 50761,
       "csso": 53313,
       "esbuild": 77026,
@@ -411,7 +411,7 @@
     "results": {
       "clean-css": 19626,
       "csskit": 19496,
-      "csslop": 15173,
+      "csslop": 15200,
       "cssnano": 14081,
       "csso": 18952,
       "esbuild": 19738,
@@ -471,7 +471,7 @@
     "results": {
       "clean-css": 183378,
       "csskit": 183154,
-      "csslop": 175768,
+      "csslop": 175758,
       "cssnano": 177067,
       "csso": 183048,
       "esbuild": 184401,
@@ -501,7 +501,7 @@
     "results": {
       "clean-css": 12603,
       "csskit": 12802,
-      "csslop": 11090,
+      "csslop": 11089,
       "cssnano": 10366,
       "csso": 12523,
       "esbuild": 12749,
@@ -546,7 +546,7 @@
     "results": {
       "clean-css": 8999,
       "csskit": 20250,
-      "csslop": 19065,
+      "csslop": 19151,
       "cssnano": 19526,
       "csso": 6676,
       "esbuild": 20293,
@@ -651,7 +651,7 @@
     "results": {
       "clean-css": 238475,
       "csskit": 238260,
-      "csslop": 164134,
+      "csslop": 164154,
       "cssnano": 194365,
       "csso": 201411,
       "esbuild": 240349,
@@ -666,7 +666,7 @@
     "results": {
       "clean-css": 25106,
       "csskit": 25131,
-      "csslop": 12755,
+      "csslop": 12733,
       "cssnano": 24688,
       "csso": 25007,
       "esbuild": 25073,
@@ -711,7 +711,7 @@
     "results": {
       "clean-css": 11126,
       "csskit": 11127,
-      "csslop": 10277,
+      "csslop": 10275,
       "cssnano": 10634,
       "csso": 10885,
       "esbuild": 11328,
@@ -756,7 +756,7 @@
     "results": {
       "clean-css": 61119,
       "csskit": 61677,
-      "csslop": 53910,
+      "csslop": 53941,
       "cssnano": 58252,
       "csso": 60797,
       "esbuild": 62052,
@@ -771,7 +771,7 @@
     "results": {
       "clean-css": 116791,
       "csskit": 119484,
-      "csslop": 60157,
+      "csslop": 60271,
       "cssnano": 73564,
       "csso": 112457,
       "esbuild": 118329,
@@ -846,7 +846,7 @@
     "results": {
       "clean-css": 27567,
       "csskit": 39811,
-      "csslop": 36995,
+      "csslop": 37003,
       "cssnano": 38161,
       "csso": 18840,
       "esbuild": 39370,
@@ -876,7 +876,7 @@
     "results": {
       "clean-css": 143635,
       "csskit": 148095,
-      "csslop": 128994,
+      "csslop": 128977,
       "cssnano": "ERROR",
       "csso": 142134,
       "esbuild": 145949,
@@ -891,7 +891,7 @@
     "results": {
       "clean-css": 5459,
       "csskit": 5790,
-      "csslop": 5492,
+      "csslop": 5497,
       "cssnano": 5653,
       "csso": 5523,
       "esbuild": 5895,
@@ -981,7 +981,7 @@
     "results": {
       "clean-css": 123428,
       "csskit": 127663,
-      "csslop": 91441,
+      "csslop": 91578,
       "cssnano": 100804,
       "csso": 122377,
       "esbuild": 125637,
@@ -996,7 +996,7 @@
     "results": {
       "clean-css": 11971,
       "csskit": 12036,
-      "csslop": 11594,
+      "csslop": 11591,
       "cssnano": 11868,
       "csso": 11956,
       "esbuild": 12022,
@@ -1176,7 +1176,7 @@
     "results": {
       "clean-css": 7284,
       "csskit": 7434,
-      "csslop": 4786,
+      "csslop": 4871,
       "cssnano": 6881,
       "csso": 7410,
       "esbuild": 7275,
@@ -1191,7 +1191,7 @@
     "results": {
       "clean-css": 40082,
       "csskit": 42230,
-      "csslop": 29664,
+      "csslop": 29655,
       "cssnano": 38811,
       "csso": 29532,
       "esbuild": 41361,
@@ -1221,7 +1221,7 @@
     "results": {
       "clean-css": 60960,
       "csskit": 64213,
-      "csslop": 44741,
+      "csslop": 44751,
       "cssnano": 53920,
       "csso": 59119,
       "esbuild": 63057,
@@ -1281,7 +1281,7 @@
     "results": {
       "clean-css": 47224,
       "csskit": 47049,
-      "csslop": 39570,
+      "csslop": 39551,
       "cssnano": 195407,
       "csso": 45543,
       "esbuild": 47102,
@@ -1296,7 +1296,7 @@
     "results": {
       "clean-css": "ERROR",
       "csskit": 23013,
-      "csslop": 22687,
+      "csslop": 22685,
       "cssnano": 23008,
       "csso": "ERROR",
       "esbuild": 23354,
@@ -1431,7 +1431,7 @@
     "results": {
       "clean-css": 252550,
       "csskit": 254070,
-      "csslop": 199927,
+      "csslop": 199967,
       "cssnano": 207385,
       "csso": 252766,
       "esbuild": 253587,
@@ -1506,7 +1506,7 @@
     "results": {
       "clean-css": 46654,
       "csskit": 47136,
-      "csslop": 41833,
+      "csslop": 41837,
       "cssnano": 45284,
       "csso": 46079,
       "esbuild": 47177,
@@ -1536,7 +1536,7 @@
     "results": {
       "clean-css": "ERROR",
       "csskit": 60606,
-      "csslop": 59800,
+      "csslop": 59803,
       "cssnano": 60638,
       "csso": 44650,
       "esbuild": 61363,
@@ -1626,7 +1626,7 @@
     "results": {
       "clean-css": 7870,
       "csskit": 12225,
-      "csslop": 11473,
+      "csslop": 11498,
       "cssnano": 11867,
       "csso": 10017,
       "esbuild": 12156,
@@ -1656,7 +1656,7 @@
     "results": {
       "clean-css": 283568,
       "csskit": 282950,
-      "csslop": 268581,
+      "csslop": 268639,
       "cssnano": 280068,
       "csso": 279501,
       "esbuild": 283173,
@@ -1731,7 +1731,7 @@
     "results": {
       "clean-css": 20582,
       "csskit": 21380,
-      "csslop": 15473,
+      "csslop": 15476,
       "cssnano": 20833,
       "csso": 19984,
       "esbuild": 21076,
@@ -1866,7 +1866,7 @@
     "results": {
       "clean-css": 38537,
       "csskit": 39136,
-      "csslop": 35335,
+      "csslop": 35362,
       "cssnano": 37228,
       "csso": 39523,
       "esbuild": 39231,
@@ -1881,7 +1881,7 @@
     "results": {
       "clean-css": 86572,
       "csskit": 86252,
-      "csslop": 75157,
+      "csslop": 75169,
       "cssnano": 82180,
       "csso": 87845,
       "esbuild": 87252,
@@ -1911,7 +1911,7 @@
     "results": {
       "clean-css": 6924,
       "csskit": 7149,
-      "csslop": 6491,
+      "csslop": 6497,
       "cssnano": 6919,
       "csso": 7034,
       "esbuild": 7176,
@@ -1956,7 +1956,7 @@
     "results": {
       "clean-css": 7391,
       "csskit": 7390,
-      "csslop": 5961,
+      "csslop": 5965,
       "cssnano": 7192,
       "csso": 7361,
       "esbuild": 7417,
@@ -1986,7 +1986,7 @@
     "results": {
       "clean-css": 64070,
       "csskit": 65454,
-      "csslop": 54569,
+      "csslop": 54584,
       "cssnano": 59746,
       "csso": 62597,
       "esbuild": 64673,
@@ -2001,7 +2001,7 @@
     "results": {
       "clean-css": 15422,
       "csskit": 15504,
-      "csslop": 12448,
+      "csslop": 12470,
       "cssnano": 14136,
       "csso": 15743,
       "esbuild": 15682,
@@ -2106,7 +2106,7 @@
     "results": {
       "clean-css": 51410,
       "csskit": 52742,
-      "csslop": 44239,
+      "csslop": 44240,
       "cssnano": 49012,
       "csso": 51322,
       "esbuild": 51907,
@@ -2121,7 +2121,7 @@
     "results": {
       "clean-css": 44951,
       "csskit": 47177,
-      "csslop": 39689,
+      "csslop": 39691,
       "cssnano": 42535,
       "csso": 44798,
       "esbuild": 45507,
@@ -2181,7 +2181,7 @@
     "results": {
       "clean-css": 84846,
       "csskit": 86505,
-      "csslop": 78259,
+      "csslop": 78271,
       "cssnano": 82862,
       "csso": 84242,
       "esbuild": 85937,
@@ -2226,7 +2226,7 @@
     "results": {
       "clean-css": 94865,
       "csskit": 94200,
-      "csslop": 77648,
+      "csslop": 77699,
       "cssnano": 87546,
       "csso": 94308,
       "esbuild": 94019,
@@ -2241,7 +2241,7 @@
     "results": {
       "clean-css": 22133,
       "csskit": 22643,
-      "csslop": 18699,
+      "csslop": 18708,
       "cssnano": 20917,
       "csso": 22143,
       "esbuild": 22548,
@@ -2301,7 +2301,7 @@
     "results": {
       "clean-css": 9654,
       "csskit": 9843,
-      "csslop": 8987,
+      "csslop": 8968,
       "cssnano": 9473,
       "csso": 9579,
       "esbuild": 9852,
@@ -2361,7 +2361,7 @@
     "results": {
       "clean-css": 6790,
       "csskit": 6800,
-      "csslop": 3117,
+      "csslop": 3139,
       "cssnano": 3832,
       "csso": 6815,
       "esbuild": 6814,
@@ -2391,7 +2391,7 @@
     "results": {
       "clean-css": 46336,
       "csskit": 46269,
-      "csslop": 38784,
+      "csslop": 38852,
       "cssnano": 42292,
       "csso": 45780,
       "esbuild": 46266,
@@ -2436,7 +2436,7 @@
     "results": {
       "clean-css": 27828,
       "csskit": 27900,
-      "csslop": 25638,
+      "csslop": 25641,
       "cssnano": 27091,
       "csso": 27844,
       "esbuild": 28309,
@@ -2466,7 +2466,7 @@
     "results": {
       "clean-css": 132202,
       "csskit": 142255,
-      "csslop": 131169,
+      "csslop": 131253,
       "cssnano": "ERROR",
       "csso": "ERROR",
       "esbuild": 146670,
@@ -2481,7 +2481,7 @@
     "results": {
       "clean-css": 44352,
       "csskit": 54213,
-      "csslop": 18893,
+      "csslop": 18902,
       "cssnano": 45472,
       "csso": 43921,
       "esbuild": 53502,
@@ -2541,7 +2541,7 @@
     "results": {
       "clean-css": 73999,
       "csskit": 75290,
-      "csslop": 68795,
+      "csslop": 68798,
       "cssnano": 70633,
       "csso": 76267,
       "esbuild": 75206,
@@ -2556,7 +2556,7 @@
     "results": {
       "clean-css": 16513,
       "csskit": 16513,
-      "csslop": 13765,
+      "csslop": 13746,
       "cssnano": 14396,
       "csso": 16549,
       "esbuild": 16574,
@@ -2616,7 +2616,7 @@
     "results": {
       "clean-css": 294154,
       "csskit": 289148,
-      "csslop": 236349,
+      "csslop": 236399,
       "cssnano": 287557,
       "csso": 285454,
       "esbuild": 293879,
@@ -2646,7 +2646,7 @@
     "results": {
       "clean-css": 9052,
       "csskit": 12164,
-      "csslop": 5562,
+      "csslop": 5682,
       "cssnano": 92325,
       "csso": 9780,
       "esbuild": 12484,
@@ -2721,7 +2721,7 @@
     "results": {
       "clean-css": 280294,
       "csskit": 282643,
-      "csslop": 265288,
+      "csslop": 265398,
       "cssnano": 238343,
       "csso": 279768,
       "esbuild": 281131,
@@ -2736,7 +2736,7 @@
     "results": {
       "clean-css": 68668,
       "csskit": 70143,
-      "csslop": 18653,
+      "csslop": 18664,
       "cssnano": 21868,
       "csso": 66389,
       "esbuild": 69781,
@@ -2841,7 +2841,7 @@
     "results": {
       "clean-css": 22440,
       "csskit": 22475,
-      "csslop": 21220,
+      "csslop": 21223,
       "cssnano": 21790,
       "csso": 22273,
       "esbuild": 22432,
@@ -2856,7 +2856,7 @@
     "results": {
       "clean-css": 6976,
       "csskit": 6463,
-      "csslop": 6396,
+      "csslop": 6377,
       "cssnano": 6340,
       "csso": 6798,
       "esbuild": 6684,
@@ -2931,7 +2931,7 @@
     "results": {
       "clean-css": 5443,
       "csskit": 5475,
-      "csslop": 4513,
+      "csslop": 4536,
       "cssnano": 5151,
       "csso": 5210,
       "esbuild": 5496,
